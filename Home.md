@@ -1,0 +1,11 @@
+todos
+- demo
+- build
+- badge
+- status
+- readme
+- gzip 
+- statistic
+- milestones
+- important lines
+- coverage report
